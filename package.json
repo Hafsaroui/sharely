@@ -8,10 +8,19 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^5.1.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HACKAMORA/Sharely.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/HACKAMORA/Sharely/issues"
+  },
+  "homepage": "https://github.com/HACKAMORA/Sharely#readme",
+  "description": ""
 }
