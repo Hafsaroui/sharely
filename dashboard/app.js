@@ -1,4 +1,5 @@
 // app.js
+require('./config/db');
 
 // Handle folder creation
 document.getElementById('createFolder').addEventListener('click', async function() {
